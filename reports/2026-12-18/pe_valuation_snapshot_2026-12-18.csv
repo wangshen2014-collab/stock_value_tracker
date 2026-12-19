@@ -1,0 +1,10 @@
+Ticker,Company,Status,Method,Data Quality,Current Price,Current TTM EPS,Current TTM PE,Historical EPS Reports Used,PE_90D_Count,PE_90D_Min,PE_90D_Max,PE_90D_Mean,PE_90D_Median,PE_90D_Std,PE_90D_P10,PE_90D_P90,PE_90D_Current_ZScore,PE_90D_Current_Percentile,Value_90D_Min,Value_90D_Max,Value_90D_Mean,Value_90D_Lower_1Std,Value_90D_Upper_1Std,Value_90D_P10,Value_90D_P90,PE_180D_Count,PE_180D_Min,PE_180D_Max,PE_180D_Mean,PE_180D_Median,PE_180D_Std,PE_180D_P10,PE_180D_P90,PE_180D_Current_ZScore,PE_180D_Current_Percentile,Value_180D_Min,Value_180D_Max,Value_180D_Mean,Value_180D_Lower_1Std,Value_180D_Upper_1Std,Value_180D_P10,Value_180D_P90
+GOOG,N/A,No positive current TTM EPS; PE analysis skipped,Skipped,No usable PE history,275.2900085449219,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MSFT,N/A,No positive current TTM EPS; PE analysis skipped,Skipped,No usable PE history,439.20001220703125,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+META,N/A,No positive current TTM EPS; PE analysis skipped,Skipped,No usable PE history,703.7999877929688,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+AMZN,N/A,No positive current TTM EPS; PE analysis skipped,Skipped,No usable PE history,259.42999267578125,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+AAPL,N/A,No positive current TTM EPS; PE analysis skipped,Skipped,No usable PE history,328.7300109863281,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+NVDA,N/A,No positive current TTM EPS; PE analysis skipped,Skipped,No usable PE history,137.77000427246094,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+AMD,N/A,No positive current TTM EPS; PE analysis skipped,Skipped,No usable PE history,507.17999267578125,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+AVGO,N/A,No positive current TTM EPS; PE analysis skipped,Skipped,No usable PE history,389.04998779296875,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+NFLX,N/A,No positive current TTM EPS; PE analysis skipped,Skipped,No usable PE history,60.47999954223633,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
